@@ -24,7 +24,7 @@ Section 6 reports rates in percent and paired differences with approximate
 95% intervals in percentage points. Check the achieved margin against 1 pp.
 Section 7 interprets the results for each noise level.
 
-Course source: Stochastic Processes and Simulations, pp. 3-5 and 24.
+Course source: Stochastic Processes and Simulations
 
 The narrative reports the reference run with the supplied settings.
 Run All to generate the figures and tables. Changing settings or seeds
